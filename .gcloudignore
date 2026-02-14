@@ -1,0 +1,12 @@
+.gcloudignore
+.git
+.gitignore
+node_modules/
+backend/venv/
+backend/__pycache__/
+backend/reports/
+frontend/node_modules/
+frontend/dist/
+.env
+*.pdf
+*.odt
